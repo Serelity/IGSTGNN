@@ -63,3 +63,6 @@ scripts/benchmark_pase_compact.py text eol=lf
 scripts/run_pase_efficiency.sh text eol=lf
 tests/test_pase_efficiency.py text eol=lf
 .github/workflows/pase-efficiency.yml text eol=lf
+experiments/pase_pair_cc/* text eol=lf
+scripts/run_pase_pair.sh text eol=lf
+tests/test_pase_pair_*.py text eol=lf
